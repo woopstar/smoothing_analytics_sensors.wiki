@@ -19,12 +19,12 @@ SAS was extracted from the smoothing logic in
 
 | You want to…                      | Read                                      |
 | --------------------------------- | ----------------------------------------- |
-| Install SAS                       | [Installation](installation.md)           |
-| Pick filter settings              | [Configuration](configuration.md)         |
-| Know which entities you get       | [Sensors reference](sensors-reference.md) |
-| Understand the formulas           | [Filter math](filter-math.md)             |
-| Fix a sensor that stays `unknown` | [Troubleshooting](troubleshooting.md)     |
-| Contribute                        | [Development](development.md)             |
+| Install SAS                       | [Installation](installation)           |
+| Pick filter settings              | [Configuration](configuration)         |
+| Know which entities you get       | [Sensors reference](sensors-reference) |
+| Understand the formulas           | [Filter math](filter-math)             |
+| Fix a sensor that stays `unknown` | [Troubleshooting](troubleshooting)     |
+| Contribute                        | [Development](development)             |
 
 ## Typical Use Cases
 

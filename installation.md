@@ -26,7 +26,7 @@
 
 1. **Settings → Devices & services → Add integration**.
 2. Search for **Smoothing Analytics Sensors**.
-3. Pick the input sensor and filter parameters. See [Configuration](configuration.md).
+3. Pick the input sensor and filter parameters. See [Configuration](configuration).
 
 Add one entry per sensor you want to smooth.
 

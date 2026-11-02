@@ -37,7 +37,7 @@ EMA time applies from the next input update. The entry is not reloaded.
 ### Lowpass Time Constant
 
 Weight of the newest value is `1 / time_constant`. The parameter counts **updates**, not seconds.
-See [Filter math](filter-math.md#lowpass).
+See [Filter math](filter-math#lowpass).
 
 | Value | Effect                                         |
 | ----- | ---------------------------------------------- |
@@ -56,7 +56,7 @@ The median sensor stays `unknown` until the window is full after a fresh install
 ### EMA Desired Time to Reach 95 %
 
 Target time in seconds for the EMA to follow a step change. The EMA uses the real time between its
-updates. See [Filter math](filter-math.md#ema) for how close the current formula gets to the
+updates. See [Filter math](filter-math#ema) for how close the current formula gets to the
 target.
 
 ## Presets
