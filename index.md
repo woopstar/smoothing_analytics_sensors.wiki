@@ -5,7 +5,8 @@ This table drives the wiki sidebar. Add a row when you add a page.
 | Document                                  | Description                                     |
 | ----------------------------------------- | ----------------------------------------------- |
 | [Home](Home)                           | What SAS is and where to start                  |
-| [Installation](installation)           | HACS and manual install, requirements           |
+| [Why SAS](why-sas)                     | SAS compared with the HA Filter and Statistics  |
+| [Installation](installation)           | Marketplace, HACS and manual install            |
 | [Configuration](configuration)         | Config and options flow, parameters, presets    |
 | [Sensors reference](sensors-reference) | Entities, unique IDs, attributes, units         |
 | [Filter math](filter-math)             | Lowpass, median and EMA formulas and behavior   |
