@@ -1,0 +1,12 @@
+# Smoothing Analytics Sensors
+
+## Quick Reference
+
+- [Home](Home) — What SAS is and where to start
+- [Installation](installation) — HACS and manual install, requirements
+- [Configuration](configuration) — Config and options flow, parameters, presets
+- [Sensors reference](sensors-reference) — Entities, unique IDs, attributes, units
+- [Filter math](filter-math) — Lowpass, median and EMA formulas and behavior
+- [Troubleshooting](troubleshooting) — Common problems, logs and known issues
+- [Development](development) — Tooling, quality gates, workflows, agent skills
+
